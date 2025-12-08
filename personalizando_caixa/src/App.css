@@ -1,0 +1,18 @@
+/* App.css */
+
+/* Container geral do modelo 3D */
+.container_m3D {
+  
+  height: 50vh;        /* metade da altura da tela */
+  border: 3px solid red;  /* borda visível */
+  box-sizing: border-box; /* inclui borda no tamanho total */
+
+  overflow: hidden;      /* evita que algo "vaze" do container */
+}
+
+/* Canvas do react-three-fiber */
+.canva_m3D {
+  width: 100%;       /* ocupa 100% do container */
+  height: 100%;
+  display: block;    /* remove comportamento inline default do canvas */
+}
